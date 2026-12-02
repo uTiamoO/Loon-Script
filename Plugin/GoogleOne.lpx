@@ -7,7 +7,7 @@
 # com\.google\.one\.30tb\.m com.google.GoogleMobile.30tb.m
 
 [Rewrite]
-^https://one\.google\.com/ai(?:[/?]|$) response-body-replace-regex com\.google\.one\.30tb\.m com.google.GoogleMobile.30tb.m
+^https://one\.google\.com/ai(?:[/?]|$) response-body-replace-regex g1\.ios\.20tb\.m\.v2 com.google.GoogleMobile.30tb.m
 
 [Mitm]
 hostname = one.google.com
